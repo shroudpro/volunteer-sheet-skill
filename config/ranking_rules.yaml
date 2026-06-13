@@ -1,0 +1,27 @@
+default:
+  rush:
+    label: 冲
+    min_probability: 30
+    max_probability: 50
+    min_ratio: 0.70
+    max_ratio: 0.95
+    note: 往年最低位次略优于用户位次，适合作为冲刺项。
+  match:
+    label: 稳
+    min_probability: 60
+    max_probability: 80
+    min_ratio: 0.95
+    max_ratio: 1.25
+    note: 往年最低位次与用户位次接近，适合作为主体志愿。
+  safe:
+    label: 保
+    min_probability: 85
+    max_probability: 95
+    min_ratio: 1.25
+    max_ratio: 99.00
+    note: 往年最低位次明显低于用户位次，适合作为兜底。
+
+notes:
+  - ratio = prior_year_min_rank / student_rank
+  - ratio 越大，说明往年录取位次越靠后，录取更稳。
+  - 新高考转换年份、招生计划大幅变化、专业组调整时必须人工复核。

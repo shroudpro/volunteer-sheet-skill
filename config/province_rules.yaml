@@ -1,0 +1,19 @@
+山东:
+  exam_mode: 新高考3+3
+  volunteer_mode: 专业(类)+院校
+  default_volunteer_count: 96
+  ranking_basis: 全省位次
+  caution: 按专业+学校平行志愿排序，正式填报必须用当年全省位次和选科要求复核。
+浙江:
+  exam_mode: 新高考3+3
+  volunteer_mode: 专业(类)+院校
+  ranking_basis: 全省位次
+河北:
+  exam_mode: 新高考3+1+2
+  volunteer_mode: 院校专业组或专业+院校，以当年考试院规则为准
+  ranking_basis: 首选科目类位次
+河南:
+  exam_mode: 新高考3+1+2
+  volunteer_mode: 院校专业组，以当年考试院规则为准
+  ranking_basis: 首选科目类位次
+  caution: 2025年起新高考，旧高考年份数据不可直接按分数对比。
